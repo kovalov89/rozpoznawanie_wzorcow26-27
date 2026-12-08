@@ -1,0 +1,3 @@
+Metoda,Obiekty,Cechy,Czas całkowity [s],ARI,Liczba grup,Szum [%]
+CLASSIX,400,256,0.052224551999984214,1.0,10,0.0
+DBSCAN,400,256,0.11556886400001076,1.0,10,0.0
